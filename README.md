@@ -28,7 +28,7 @@ channel_id: "1234567890123456789"
 Invite the bot to your server:
 
 ```
-https://discord.com/oauth2/authorize?client_id=<Application ID>&scope=bot&permissions=3072
+https://discord.com/oauth2/authorize?client_id=<Application ID>&scope=bot&permissions=134144
 ```
 
 And also build and run the bot on whatever machine you want.
